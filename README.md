@@ -83,8 +83,3 @@ Here are some custom AI integrations I've built:
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=keenglomerate&theme=solarized-dark" alt="keenglomerate streak"/>
 </div>
 
----
-
-<div align="center">
-  <sub>Designed with 💙 using Python, React, and Gemini AI.</sub>
-</div>
