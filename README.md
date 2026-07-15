@@ -70,10 +70,10 @@ Here are some custom AI integrations I've built:
   <table border="0">
     <tr>
       <td width="50%" align="center">
-        <img src="https://github-readme-stats.vercel.app/api?username=keenglomerate&show_icons=true&theme=solarized-dark&count_private=true" width="100%" alt="keenglomerate stats"/>
+        <img src="https://github-stats-extended.vercel.app/api?username=keenglomerate&show_icons=true&theme=solarized-dark&count_private=true" width="100%" alt="keenglomerate stats"/>
       </td>
       <td width="50%" align="center">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=keenglomerate&layout=compact&theme=solarized-dark" width="100%" alt="keenglomerate top languages"/>
+        <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=keenglomerate&layout=compact&theme=solarized-dark" width="100%" alt="keenglomerate top languages"/>
       </td>
     </tr>
   </table>
